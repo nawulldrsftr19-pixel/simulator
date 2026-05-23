@@ -77,6 +77,5 @@ if len(st.session_state.dataX) > 0:
     ax.set_ylabel("pH")
     ax.set_title("Kurva Titrasi")
 
-    st.pyplot(fig)
 else:
     st.write("Belum ada data grafik")
